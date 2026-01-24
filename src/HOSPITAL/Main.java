@@ -1,9 +1,11 @@
+package HOSPITAL;
+
 import menu.Menu;
-import menu.MenuManager;
+import menu.HospitalMenu;
 
 public class Main {
     public static void main(String[] args) {
-        Menu menu = new MenuManager();
+        Menu menu = new HospitalMenu();
         menu.run();
     }
 }
